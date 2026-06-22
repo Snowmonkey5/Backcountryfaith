@@ -1,186 +1,168 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script>
-if (window.location.hostname === "www.backcountryfaith.com") {
-  window.location.replace("https://backcountryfaith.com" + window.location.pathname);
-}
-</script>
 <meta charset="UTF-8">
-<title>BackCountryFaith Tech</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BackCountryFaith</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap" rel="stylesheet">
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Roboto+Slab:wght@300;400;600;700&display=swap" rel="stylesheet">
 
 <style>
-html, body{
-  margin:0;
-  height:100%;
-  font-family:'Orbitron', sans-serif;
-  color:white;
-  background:black;
-}
-
-/* FULL BACKGROUND */
 body{
-  background: radial-gradient(circle at center, #001f1f, #000);
-  background-attachment: fixed;
+    margin:0;
+    background:#f4f1e8;
+    color:#1f1f1f;
+    font-family:'Roboto Slab', serif;
 }
 
-/* MAIN */
-#main{
-  min-height:100vh;
-  padding:20px;
-  text-align:center;
+/* HEADER */
+header{
+    background:#1e2b1e;
+    padding:25px;
+    text-align:center;
 }
 
-.product{
-  display:flex;
-  flex-wrap:wrap;
-  justify-content:center;
-  gap:40px;
+.logo{
+    font-family:'Black Ops One', cursive;
+    font-size:48px;
+    color:white;
+    letter-spacing:2px;
 }
 
-/* CARD */
-.card{
-  width:320px;
-  background:#111;
-  border-radius:15px;
-  overflow:hidden;
-  box-shadow:0 0 25px #00ffcc55;
-  transition:0.2s;
+/* HERO */
+.hero{
+    text-align:center;
+    padding:80px 20px;
+    background:#e9e4d8;
 }
 
-.card img{
-  width:100%;
-  height:220px;
-  object-fit:cover;
-  cursor:pointer;
+.hero h1{
+    font-family:'Roboto Slab', serif;
+    font-size:42px;
+    margin-bottom:10px;
 }
 
-/* INFO */
-.info{
-  max-width:400px;
-  text-align:left;
+.hero p{
+    max-width:750px;
+    margin:auto;
+    color:#444;
+    line-height:1.7;
 }
 
-.price{
-  font-size:26px;
-  color:#00ffcc;
-  margin-top:10px;
+/* SECTIONS */
+.section{
+    max-width:1000px;
+    margin:auto;
+    padding:60px 20px;
+    text-align:center;
 }
 
-/* SELLER */
-.seller{
-  margin-top:15px;
-  background:#111;
-  padding:12px;
-  border-radius:10px;
+.title{
+    font-size:30px;
+    margin-bottom:20px;
+    font-family:'Roboto Slab', serif;
 }
 
 /* BUTTON */
-.buy-btn{
-  margin-top:20px;
-  padding:15px;
-  width:100%;
-  border:none;
-  border-radius:10px;
-  background:#00ffcc;
-  font-size:18px;
-  cursor:pointer;
+.btn{
+    display:inline-block;
+    background:#1e2b1e;
+    color:white;
+    padding:15px 30px;
+    text-decoration:none;
+    font-weight:600;
+    border-radius:8px;
+    transition:0.2s;
+    font-family:'Roboto Slab', serif;
 }
 
-/* VIEWER */
-#viewer{
-  position:fixed;
-  top:0;
-  left:0;
-  width:100%;
-  height:100%;
-  background:#000;
-  display:none;
-  justify-content:center;
-  align-items:center;
+.btn:hover{
+    background:#2f4a2f;
+    transform:translateY(-2px);
 }
 
-#viewer img{
-  max-width:90%;
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    margin-top:30px;
+}
+
+.card{
+    background:white;
+    border:1px solid #ddd;
+    border-radius:10px;
+    padding:20px;
+    text-align:left;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:30px;
+    background:#1e2b1e;
+    color:white;
+    margin-top:50px;
+    font-family:'Roboto Slab', serif;
 }
 </style>
 </head>
 
 <body>
 
-<div id="main">
+<header>
+    <div class="logo">BACKCOUNTRYFAITH</div>
+</header>
 
-<h1>BackCountryFaith Tech</h1>
+<section class="hero">
+    <h1>Camping Gear & Monitors</h1>
+    <p>
+        Explore outdoor equipment and display technology available through our official eBay store.
+    </p>
+</section>
 
-<div class="product">
+<section class="section">
+    <h2 class="title">Shop Now</h2>
 
-<!-- IMAGE -->
-<div>
-  <div class="card" id="card">
-    <img id="mainImg" src="https://i.ebayimg.com/images/g/Q8gAAeSwPZBp7Y7H/s-l1600.jpg">
-  </div>
-</div>
+    <a class="btn" href="https://www.ebay.com/usr/backcountryfaith" target="_blank">
+        View eBay Store
+    </a>
+</section>
 
-<!-- INFO -->
-<div class="info">
+<section class="section">
+    <h2 class="title">Categories</h2>
 
-<h2>24 Inch Computer Gaming Monitor 165Hz IPS 1ms FHD HDMI DP FreeSync Ultra Thin</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Camping Gear</h3>
+            <p>Tents, sleeping bags, backpacks, stoves, and survival equipment for outdoor use.</p>
+        </div>
 
-<div class="price">$99.25</div>
+        <div class="card">
+            <h3>Monitors</h3>
+            <p>Gaming monitors, office displays, ultrawide screens, and accessories.</p>
+        </div>
 
-<div class="seller">
-  <strong>Seller:</strong> Backcountryfaith
-  <br><strong>100%</strong> positive feedback (345)
-</div>
+        <div class="card">
+            <h3>Outdoor Tools</h3>
+            <p>Navigation tools, emergency kits, and durable field equipment.</p>
+        </div>
+    </div>
+</section>
 
-<button class="buy-btn" onclick="buyNow()">Buy Now</button>
+<section class="section">
+    <h2 class="title">Featured Listings</h2>
 
-</div>
+    <a class="btn" href="https://www.ebay.com/usr/backcountryfaith" target="_blank">
+        Open Full Store
+    </a>
+</section>
 
-</div>
-
-</div>
-
-<!-- VIEWER -->
-<div id="viewer" onclick="closeViewer()">
-  <img id="viewerImg">
-</div>
-
-<script>
-// BUY
-function buyNow(){
-  window.open("https://www.ebay.com/itm/236784934510","_blank");
-}
-
-// FULLSCREEN
-mainImg.onclick = ()=>{
-  viewer.style.display="flex";
-  viewerImg.src = mainImg.src;
-}
-
-function closeViewer(){
-  viewer.style.display="none";
-}
-
-// 3D EFFECT
-const card=document.getElementById("card");
-
-card.addEventListener("mousemove",e=>{
-  let r=card.getBoundingClientRect();
-  let x=e.clientX-r.left;
-  let y=e.clientY-r.top;
-
-  card.style.transform=`rotateX(${(y/r.height-0.5)*15}deg)
-                        rotateY(${(x/r.width-0.5)*-15}deg)`;
-});
-
-card.addEventListener("mouseleave",()=>{
-  card.style.transform="rotateX(0) rotateY(0)";
-});
-</script>
+<footer>
+    © 2026 BackCountryFaith
+</footer>
 
 </body>
 </html>
